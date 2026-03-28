@@ -1,70 +1,73 @@
-# Getting Started with Create React App
+gh-pages: https://artemka52.github.io/react-soccer-stat/
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Ошибки CORS: если данные не загружаются, возможно, требуется активировать демо-сервер CORS Anywhere. Перейдите по ссылке https://cors-anywhere.herokuapp.com/corsdemo и нажмите кнопку «Request temporary access to the demo server». После этого обновите приложение.
 
-## Available Scripts
+# Футбольная статистка
 
-In the project directory, you can run:
+Приложение на React для просмотра футбольных лиг, команд и матчей с использованием API [football-data.org](https://www.football-data.org/). Позволяет переключаться между лигами и командами, искать, листать списки с пагинацией, а также просматривать матчи с фильтрацией по дате.
 
-### `npm start`
+## Возможности
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Вкладки «Лиги» и «Команды»** – быстрый переключение между списком всех лиг и всех команд.
+- **Поиск** – фильтрация лиг или команд по названию.
+- **Пагинация** – списки показывают по 16 элементов на странице с удобной навигацией.
+- **Хлебные крошки** – при выборе лиги или команды появляется навигационная цепочка для возврата.
+- **Детали матчей** – для выбранной лиги или команды отображается таблица матчей с датой, временем, статусом и счётом (включая дополнительное время и пенальти).
+- **Фильтр по дате** – возможность задать интервал дат для отображения матчей.
+- **Адаптивный дизайн** – корректное отображение на разных устройствах.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Стек технологий
 
-### `npm test`
+- React 
+- CSS 
+- API Football Data (v2 / v4)
+- CORS Anywhere прокси (для разработки)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Требования
 
-### `npm run build`
+- Node.js (версия 14 или выше)
+- npm или yarn
+- API-ключ с [football-data.org](https://www.football-data.org/) (бесплатный тариф подходит)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Установка и запуск
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+1. **Клонируйте репозиторий**
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+   ```bash
+   git clone https://github.com/Artemka52/react-soccer-stat.git
+   cd react-soccer-stat
+   ```
 
-### `npm run eject`
+2. **Установите зависимости**
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+   ```bash
+   npm install
+   ```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+   (или `yarn install`)
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+3. **Создайте файл с переменными окружения**
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+   В корне проекта создайте файл `.env` и добавьте ваш API-ключ:
 
-## Learn More
+   ```env
+   REACT_APP_FOOTBALL_API_KEY=ваш_ключ_api
+   ```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+4. **Запустите приложение в режиме разработки**
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+   ```bash
+   npm start
+   ```
 
-### Code Splitting
+   Приложение откроется в браузере по адресу [http://localhost:3000](http://localhost:3000).
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Использование
 
-### Analyzing the Bundle Size
+- В **шапке** переключайтесь между «Лиги» и «Команды».
+- В **строке поиска** вводите текст для фильтрации списка.
+- Нажмите на карточку лиги или команды, чтобы увидеть список матчей.
+- В режиме просмотра матчей используйте **фильтр по дате**, чтобы отобразить матчи за определённый период.
+- Для навигации по спискам используйте **пагинацию** внизу страницы.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
 
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
