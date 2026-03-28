@@ -1,0 +1,14 @@
+.search-bar {
+  display: flex;
+  width: 80%;
+  padding: 10px;
+  background-color:rgb(231, 240, 248) ;
+  
+  border-radius: 8px;
+  margin: 10px auto;
+
+  
+  justify-content: center;
+
+  box-shadow:1.5px 1.5px rgb(128, 118, 118);
+}
